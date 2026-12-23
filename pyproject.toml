@@ -40,9 +40,9 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/jmalkynj/codebasir"
-Repository = "https://github.com/jmalkynj/codebasir"
-Issues = "https://github.com/jmalkynj/codebasir/issues"
+Homepage = "https://github.com/rhb7x/codebasir"
+Repository = "https://github.com/rhb7x/codebasir"
+Issues = "https://github.com/rhb7x/codebasir/issues"
 
 [project.scripts]
 codebasir = "codebasir.cli:main"

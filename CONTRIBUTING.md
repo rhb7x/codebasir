@@ -46,7 +46,7 @@ Please explain:
 Clone the repository:
 
 ```bash
-git clone https://github.com/jmalkynj/codebasir.git
+git clone https://github.com/rhb7x/codebasir.git
 cd codebasir
 ```
 

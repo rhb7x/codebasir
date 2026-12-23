@@ -2,9 +2,9 @@
 
 > **Understand your code. Fix your errors.**
 
-[![Tests](https://github.com/jmalkynj/codebasir/actions/workflows/tests.yml/badge.svg)](https://github.com/jmalkynj/codebasir/actions/workflows/tests.yml)
-[![Release](https://img.shields.io/github/v/tag/jmalkynj/codebasir?label=release)](https://github.com/jmalkynj/codebasir/releases)
-[![License](https://img.shields.io/github/license/jmalkynj/codebasir)](https://github.com/jmalkynj/codebasir/blob/main/LICENSE)
+[![Tests](https://github.com/rhb7x/codebasir/actions/workflows/tests.yml/badge.svg)](https://github.com/rhb7x/codebasir/actions/workflows/tests.yml)
+[![Release](https://img.shields.io/github/v/tag/rhb7x/codebasir?label=release)](https://github.com/rhb7x/codebasir/releases)
+[![License](https://img.shields.io/github/license/rhb7x/codebasir)](https://github.com/rhb7x/codebasir/blob/main/LICENSE)
 [![Python](https://img.shields.io/badge/python-3.9%2B-blue)](https://www.python.org/)
 
 CodeBasir is an open-source developer tool that helps programmers understand programming errors in a simple and clear way.
@@ -99,7 +99,7 @@ pip install requests
 Clone the repository:
 
 ```bash
-git clone https://github.com/jmalkynj/codebasir.git
+git clone https://github.com/rhb7x/codebasir.git
 cd codebasir
 ```
 
